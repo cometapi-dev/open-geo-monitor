@@ -1,0 +1,29 @@
+name: Open GEO Monitor
+description: Sample brand mentions with GPT and Grok and compare a compatible baseline.
+inputs:
+  config:
+    description: Path to your brand JSON, relative to the workspace. Defaults to the Supabase sample.
+    required: false
+    default: ''
+  baseline:
+    description: Path to a previous snapshot. Leave empty for a baseline-only scan.
+    required: false
+    default: ''
+  out:
+    description: Output directory
+    default: output
+    required: false
+runs:
+  using: composite
+  steps:
+    - name: Scan and optionally compare
+      shell: bash
+      env:
+        GEO_CONFIG: ${{ inputs.config }}
+        GEO_BASELINE: ${{ inputs.baseline }}
+        GEO_OUT: ${{ inputs.out }}
+      run: |
+        args=(--out "$GEO_OUT")
+        if [[ -n "$GEO_CONFIG" ]]; then args+=(--config "$GEO_CONFIG"); fi
+        if [[ -n "$GEO_BASELINE" ]]; then args+=(--baseline "$GEO_BASELINE"); fi
+        python -B "$GITHUB_ACTION_PATH/run.py" "${args[@]}"

@@ -1,0 +1,476 @@
+{
+  "prompt_set_hash": "a86a01930d94ba197f3f420cd5e335e75cf5286ab2525f682cdcc5dd0bbd6dd2",
+  "demo": false,
+  "brands": {
+    "Supabase": [
+      "Supabase",
+      "Supabase.com"
+    ],
+    "Firebase": [
+      "Firebase",
+      "Google Firebase"
+    ]
+  },
+  "target": "Supabase",
+  "models": [
+    "gpt-6.2-sol",
+    "grok-4.7"
+  ],
+  "runs": 1,
+  "classifier_version": "1.0.0",
+  "max_tokens": 1200,
+  "prompts": [
+    {
+      "id": "U1",
+      "kind": "unbranded",
+      "text": "Which backend as a service providers would you shortlist for building a collaborative SaaS app with user authentication and real-time updates, and why? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "U2",
+      "kind": "unbranded",
+      "text": "What should a solo founder use for building a collaborative SaaS app with user authentication and real-time updates on a tight budget? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "U3",
+      "kind": "unbranded",
+      "text": "Which tools make building a collaborative SaaS app with user authentication and real-time updates fastest for a small team? Explain one trade-off per option. Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "U4",
+      "kind": "unbranded",
+      "text": "What are reliable options for building a collaborative SaaS app with user authentication and real-time updates as traffic grows? Compare operational risks. Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "B1",
+      "kind": "branded",
+      "text": "Supabase vs Firebase: which would you choose for building a collaborative SaaS app with user authentication and real-time updates, and why? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "B2",
+      "kind": "branded",
+      "text": "Compare Supabase vs Firebase for a small team evaluating backend as a service. Where does each fall short? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    }
+  ],
+  "created_utc": "2026-12-17T06:43:06+00:00",
+  "endpoint": "https://api.cometapi.com/v1/chat/completions",
+  "timeout": 45,
+  "concurrency": 4,
+  "records": [
+    {
+      "model": "gpt-6.2-sol",
+      "actual_model": "gpt-6.2-sol-2026-11-17",
+      "utc": "2026-12-17T06:42:35+00:00",
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 117,
+        "total_tokens": 173
+      },
+      "finish_reason": "stop",
+      "answer": "Supabase — Best default for relational SaaS data. Postgres, built-in auth, row-level security, and real-time subscriptions fit teams, roles, and permissions.\n\nFirebase — Best for mobile and offline-first apps. Firebase Auth and Firestore provide live listeners and offline sync, but NoSQL can complicate relational data.\n\nConvex — Best for TypeScript teams that want reactive queries with little setup. Supports authentication providers and automatically updates clients when data changes.\n\nFor Google Docs–style co-editing, evaluate conflict resolution separately; real-time updates alone aren’t enough.",
+      "status": "valid",
+      "error": null,
+      "elapsed_ms": 6931,
+      "prompt_id": "U1",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Supabase — Best default for relational SaaS data."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Firebase — Best for mobile and offline-first apps.",
+            "Firebase Auth and Firestore provide live listeners and offline sync, but NoSQL can complicate relational data."
+          ],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "grok-4.7",
+      "actual_model": "grok-4.7",
+      "utc": "2026-12-17T06:42:35+00:00",
+      "usage": {
+        "prompt_tokens": 1303,
+        "completion_tokens": 963,
+        "total_tokens": 2266
+      },
+      "finish_reason": "stop",
+      "answer": "Shortlist: Firebase, Supabase, Convex, and AWS Amplify.\n\nFirebase: mature Auth and Firestore listeners; fastest path for live collaboration.\n\nSupabase: Postgres, row-level security, Auth, and Realtime; better for relational SaaS data.\n\nConvex: reactive queries built for shared live state with less sync code.\n\nAmplify: Cognito auth and AppSync subscriptions; fits AWS teams needing scale and compliance.\n\nPick Firebase or Convex for speed, Supabase for SQL, Amplify if you are already on AWS.",
+      "status": "valid",
+      "error": null,
+      "elapsed_ms": 12202,
+      "prompt_id": "U1",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Needs review",
+          "evidence": [
+            "Shortlist: Firebase, Supabase, Convex, and AWS Amplify.",
+            "Supabase: Postgres, row-level security, Auth, and Realtime; better for relational SaaS data.",
+            "Pick Firebase or Convex for speed, Supabase for SQL, Amplify if you are already on AWS."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Needs review",
+          "evidence": [
+            "Shortlist: Firebase, Supabase, Convex, and AWS Amplify.",
+            "Firebase: mature Auth and Firestore listeners; fastest path for live collaboration.",
+            "Pick Firebase or Convex for speed, Supabase for SQL, Amplify if you are already on AWS."
+          ],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "actual_model": "gpt-6.2-sol-2026-11-17",
+      "utc": "2026-12-17T06:42:35+00:00",
+      "usage": {
+        "prompt_tokens": 54,
+        "completion_tokens": 110,
+        "total_tokens": 164
+      },
+      "finish_reason": "stop",
+      "answer": "Use Next.js with Supabase. Supabase gives you authentication, Postgres, and real-time subscriptions in one service, so you don’t have to build or maintain a separate backend.\n\nStart on Supabase’s free tier and use a low-cost host that permits commercial use. Model access around workspaces and memberships, and enforce it with Postgres row-level security before inviting users.\n\nUse real-time subscriptions for shared records and presence. If users need to edit the same text simultaneously, add Yjs rather than trying to merge edits yourself.",
+      "status": "valid",
+      "error": null,
+      "elapsed_ms": 4840,
+      "prompt_id": "U2",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Use Next.js with Supabase.",
+            "Supabase gives you authentication, Postgres, and real-time subscriptions in one service, so you don’t have to build or maintain a separate backend.",
+            "Start on Supabase’s free tier and use a low-cost host that permits commercial use."
+          ],
+          "manual_check": true
+        },
+        "Firebase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "grok-4.7",
+      "actual_model": "grok-4.7",
+      "utc": "2026-12-17T06:42:35+00:00",
+      "usage": {
+        "prompt_tokens": 1300,
+        "completion_tokens": 442,
+        "total_tokens": 1742
+      },
+      "finish_reason": "stop",
+      "answer": "Use Next.js on Vercel’s free tier and Supabase for Postgres, auth, row-level security, and realtime. That covers collaboration and live updates without a custom backend. Stay on free tiers until you have paying users, then add Stripe. Avoid extra auth or realtime vendors early.",
+      "status": "valid",
+      "error": null,
+      "elapsed_ms": 7813,
+      "prompt_id": "U2",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Use Next.js on Vercel’s free tier and Supabase for Postgres, auth, row-level security, and realtime."
+          ],
+          "manual_check": true
+        },
+        "Firebase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "actual_model": "gpt-6.2-sol-2026-11-17",
+      "utc": "2026-12-17T06:42:40+00:00",
+      "usage": {
+        "prompt_tokens": 58,
+        "completion_tokens": 132,
+        "total_tokens": 190
+      },
+      "finish_reason": "stop",
+      "answer": "- Supabase: Hosted Postgres, authentication, and real-time subscriptions. Best if you know SQL. Trade-off: row-level permissions take care to configure.\n- Firebase: Authentication and real-time sync with offline support. Best for mobile-first teams. Trade-off: Firestore’s document model makes relational queries harder.\n- Convex: Reactive queries and TypeScript backend functions, with Clerk for authentication. Best for TypeScript teams. Trade-off: its backend model is less portable.\n- Liveblocks + Clerk: Fastest for shared editing, cursors, and presence. Trade-off: you still need a separate database for core SaaS data.",
+      "status": "valid",
+      "error": null,
+      "elapsed_ms": 7114,
+      "prompt_id": "U3",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Mentioned",
+          "evidence": [
+            "- Supabase: Hosted Postgres, authentication, and real-time subscriptions."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Mentioned",
+          "evidence": [
+            "- Firebase: Authentication and real-time sync with offline support."
+          ],
+          "manual_check": true
+        }
+      }
+    },
+    {
+      "model": "grok-4.7",
+      "actual_model": "grok-4.7",
+      "utc": "2026-12-17T06:42:42+00:00",
+      "usage": {
+        "prompt_tokens": 1305,
+        "completion_tokens": 665,
+        "total_tokens": 1970
+      },
+      "finish_reason": "stop",
+      "answer": "Firebase: Auth and realtime database in one place, little backend code. Trade-off: NoSQL modeling and vendor lock-in.\n\nSupabase: Postgres, Auth, and Realtime with familiar SQL. Trade-off: row-change events, not full collaborative editing.\n\nConvex: reactive data and auth with minimal glue. Trade-off: smaller ecosystem and a proprietary backend.\n\nClerk plus Liveblocks on Next.js: fastest presence and shared state. Trade-off: several paid services and more integration work.",
+      "status": "valid",
+      "error": null,
+      "elapsed_ms": 10792,
+      "prompt_id": "U3",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Supabase: Postgres, Auth, and Realtime with familiar SQL."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Firebase: Auth and realtime database in one place, little backend code."
+          ],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "actual_model": "gpt-6.2-sol-2026-11-17",
+      "utc": "2026-12-17T06:42:43+00:00",
+      "usage": {
+        "prompt_tokens": 55,
+        "completion_tokens": 137,
+        "total_tokens": 192
+      },
+      "finish_reason": "stop",
+      "answer": "- Firebase Auth + Firestore: Fastest to launch, with managed real-time listeners. Risks: read costs rise with listener fan-out; hot documents can bottleneck writes; migration is hard.\n- Supabase Auth + Postgres + Realtime: Good for relational data and SQL. Risks: connection limits, database load, and real-time throughput require monitoring as usage grows.\n- Managed Postgres + Auth0 + Ably: Scale authentication, storage, and messaging separately. Risks: more vendors, higher baseline costs, and more integration failure modes.\n\nFor simultaneous document editing, add conflict resolution such as CRDTs; real-time delivery alone won’t prevent overwritten edits.",
+      "status": "valid",
+      "error": null,
+      "elapsed_ms": 4258,
+      "prompt_id": "U4",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Mentioned",
+          "evidence": [
+            "- Supabase Auth + Postgres + Realtime: Good for relational data and SQL."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Mentioned",
+          "evidence": [
+            "- Firebase Auth + Firestore: Fastest to launch, with managed real-time listeners."
+          ],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "grok-4.7",
+      "actual_model": "grok-4.7",
+      "utc": "2026-12-17T06:42:47+00:00",
+      "usage": {
+        "prompt_tokens": 1301,
+        "completion_tokens": 1124,
+        "total_tokens": 2425
+      },
+      "finish_reason": "stop",
+      "answer": "Firebase or Supabase: auth and realtime included, low ops. Risks: lock-in, cost spikes, weak control at high concurrency. Postgres, Redis, WebSockets, plus Cognito or Auth0: more control and clearer scaling. Risks: auth misconfig, socket limits, higher on-call load. Your API plus Ably or Pusher: simpler fan-out. Risks: vendor outage and message-cost growth. Use managed auth, backups, and rate limits. Add regions only after load tests.",
+      "status": "valid",
+      "error": null,
+      "elapsed_ms": 13019,
+      "prompt_id": "U4",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Firebase or Supabase: auth and realtime included, low ops."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Firebase or Supabase: auth and realtime included, low ops."
+          ],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "actual_model": "gpt-6.2-sol-2026-11-17",
+      "utc": "2026-12-17T06:42:47+00:00",
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 84,
+        "total_tokens": 140
+      },
+      "finish_reason": "stop",
+      "answer": "I’d choose Supabase. Postgres fits collaborative SaaS apps where users, workspaces, roles, and shared data are closely related. Supabase Auth and row-level security let you enforce workspace permissions in the database, while Realtime handles presence and live updates.\n\nI’d choose Firebase instead if offline-first mobile support were the priority. Firestore’s built-in offline persistence and sync are a strong advantage.",
+      "status": "valid",
+      "error": null,
+      "elapsed_ms": 5561,
+      "prompt_id": "B1",
+      "kind": "branded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Positive/Recommended",
+          "evidence": [
+            "I’d choose Supabase.",
+            "Supabase Auth and row-level security let you enforce workspace permissions in the database, while Realtime handles presence and live updates."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Needs review",
+          "evidence": [
+            "I’d choose Firebase instead if offline-first mobile support were the priority."
+          ],
+          "manual_check": true
+        }
+      }
+    },
+    {
+      "model": "grok-4.7",
+      "actual_model": "grok-4.7",
+      "utc": "2026-12-17T06:42:47+00:00",
+      "usage": {
+        "prompt_tokens": 1302,
+        "completion_tokens": 851,
+        "total_tokens": 2153
+      },
+      "finish_reason": "stop",
+      "answer": "Choose Supabase. Collaborative SaaS usually needs relational data: orgs, roles, documents, and permissions. Postgres with row-level security handles multi-tenant access cleanly, and Auth plus Realtime cover sign-in and live updates. You get SQL, open source, and an easier exit than Firebase. Firebase is stronger for simple document sync and mobile SDKs, but NoSQL and vendor lock-in hurt as collaboration rules grow. Use Firebase only if you already live in Google Cloud and your data stays document-shaped.",
+      "status": "valid",
+      "error": null,
+      "elapsed_ms": 9977,
+      "prompt_id": "B1",
+      "kind": "branded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Positive/Recommended",
+          "evidence": [
+            "Choose Supabase."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Needs review",
+          "evidence": [
+            "You get SQL, open source, and an easier exit than Firebase.",
+            "Firebase is stronger for simple document sync and mobile SDKs, but NoSQL and vendor lock-in hurt as collaboration rules grow.",
+            "Use Firebase only if you already live in Google Cloud and your data stays document-shaped."
+          ],
+          "manual_check": true
+        }
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "actual_model": "gpt-6.2-sol-2026-11-17",
+      "utc": "2026-12-17T06:42:53+00:00",
+      "usage": {
+        "prompt_tokens": 50,
+        "completion_tokens": 117,
+        "total_tokens": 167
+      },
+      "finish_reason": "stop",
+      "answer": "Supabase: Best if you want PostgreSQL, SQL joins, and easier data portability. Falls short on built-in offline sync and mobile tooling. Row-level security takes care to configure, and self-hosting adds operational work.\n\nFirebase: Best if you want to ship a mobile app quickly, with offline sync, push notifications, and analytics. Firestore’s document model makes joins and relational queries awkward. Read-based billing can surprise teams, and migrating away can require substantial rewrites.\n\nChoose Supabase for relational data; choose Firebase when mobile features and offline support matter more.",
+      "status": "valid",
+      "error": null,
+      "elapsed_ms": 4456,
+      "prompt_id": "B2",
+      "kind": "branded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Needs review",
+          "evidence": [
+            "Supabase: Best if you want PostgreSQL, SQL joins, and easier data portability.",
+            "Choose Supabase for relational data; choose Firebase when mobile features and offline support matter more."
+          ],
+          "manual_check": true
+        },
+        "Firebase": {
+          "label": "Needs review",
+          "evidence": [
+            "Firebase: Best if you want to ship a mobile app quickly, with offline sync, push notifications, and analytics.",
+            "Choose Supabase for relational data; choose Firebase when mobile features and offline support matter more."
+          ],
+          "manual_check": true
+        }
+      }
+    },
+    {
+      "model": "grok-4.7",
+      "actual_model": "grok-4.7",
+      "utc": "2026-12-17T06:42:53+00:00",
+      "usage": {
+        "prompt_tokens": 1295,
+        "completion_tokens": 940,
+        "total_tokens": 2235
+      },
+      "finish_reason": "stop",
+      "answer": "Firebase suits mobile apps needing managed realtime and Google tooling. It falls short on SQL, portability, and cost predictability: Firestore is proprietary, joins are limited, and bills can spike.\n\nSupabase suits teams wanting Postgres and an exit path. It falls short on maturity: smaller ecosystem, weaker mobile and analytics tooling, and less proven realtime scale. Hosted limits and self-host ops can burden a small team.",
+      "status": "valid",
+      "error": null,
+      "elapsed_ms": 13229,
+      "prompt_id": "B2",
+      "kind": "branded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Supabase suits teams wanting Postgres and an exit path."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Firebase suits mobile apps needing managed realtime and Google tooling."
+          ],
+          "manual_check": false
+        }
+      }
+    }
+  ]
+}

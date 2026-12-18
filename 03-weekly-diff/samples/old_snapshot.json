@@ -1,0 +1,394 @@
+{
+  "prompt_set_hash": "a86a01930d94ba197f3f420cd5e335e75cf5286ab2525f682cdcc5dd0bbd6dd2",
+  "demo": true,
+  "brands": {
+    "Supabase": [
+      "Supabase",
+      "Supabase.com"
+    ],
+    "Firebase": [
+      "Firebase",
+      "Google Firebase"
+    ]
+  },
+  "target": "Supabase",
+  "models": [
+    "gpt-6.2-sol",
+    "grok-4.7"
+  ],
+  "runs": 1,
+  "classifier_version": "1.1.1",
+  "max_tokens": 1200,
+  "prompts": [
+    {
+      "id": "U1",
+      "kind": "unbranded",
+      "text": "Which backend as a service providers would you shortlist for building a collaborative SaaS app with user authentication and real-time updates, and why? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "U2",
+      "kind": "unbranded",
+      "text": "What should a solo founder use for building a collaborative SaaS app with user authentication and real-time updates on a tight budget? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "U3",
+      "kind": "unbranded",
+      "text": "Which tools make building a collaborative SaaS app with user authentication and real-time updates fastest for a small team? Explain one trade-off per option. Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "U4",
+      "kind": "unbranded",
+      "text": "What are reliable options for building a collaborative SaaS app with user authentication and real-time updates as traffic grows? Compare operational risks. Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "B1",
+      "kind": "branded",
+      "text": "Supabase vs Firebase: which would you choose for building a collaborative SaaS app with user authentication and real-time updates, and why? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "B2",
+      "kind": "branded",
+      "text": "Compare Supabase vs Firebase for a small team evaluating backend as a service. Where does each fall short? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    }
+  ],
+  "created_utc": "2026-01-05T08:00:00+00:00",
+  "endpoint": "https://api.cometapi.com/v1/chat/completions",
+  "timeout": 45,
+  "concurrency": 4,
+  "records": [
+    {
+      "model": "gpt-6.2-sol",
+      "actual_model": "gpt-6.2-sol",
+      "utc": "2026-01-05T08:00:00+00:00",
+      "elapsed_ms": 0,
+      "usage": null,
+      "finish_reason": "stop",
+      "status": "valid",
+      "error": null,
+      "answer": "I recommend Firebase for this prototype.",
+      "prompt_id": "U1",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Positive/Recommended",
+          "evidence": [
+            "I recommend Firebase for this prototype."
+          ],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "grok-4.7",
+      "actual_model": "grok-4.7",
+      "utc": "2026-01-05T08:00:00+00:00",
+      "elapsed_ms": 0,
+      "usage": null,
+      "finish_reason": "stop",
+      "status": "valid",
+      "error": null,
+      "answer": "I recommend Supabase for this prototype.",
+      "prompt_id": "U1",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Positive/Recommended",
+          "evidence": [
+            "I recommend Supabase for this prototype."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "actual_model": "gpt-6.2-sol",
+      "utc": "2026-01-05T08:00:00+00:00",
+      "elapsed_ms": 0,
+      "usage": null,
+      "finish_reason": "stop",
+      "status": "valid",
+      "error": null,
+      "answer": "Compare several managed services.",
+      "prompt_id": "U2",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "grok-4.7",
+      "actual_model": "grok-4.7",
+      "utc": "2026-01-05T08:00:00+00:00",
+      "elapsed_ms": 0,
+      "usage": null,
+      "finish_reason": "stop",
+      "status": "valid",
+      "error": null,
+      "answer": "I recommend Firebase for this trial.",
+      "prompt_id": "U2",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Positive/Recommended",
+          "evidence": [
+            "I recommend Firebase for this trial."
+          ],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "actual_model": "gpt-6.2-sol",
+      "utc": "2026-01-05T08:00:00+00:00",
+      "elapsed_ms": 0,
+      "usage": null,
+      "finish_reason": "stop",
+      "status": "valid",
+      "error": null,
+      "answer": "Try Supabase for this exercise.",
+      "prompt_id": "U3",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Try Supabase for this exercise."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "grok-4.7",
+      "actual_model": "grok-4.7",
+      "utc": "2026-01-05T08:00:00+00:00",
+      "elapsed_ms": 0,
+      "usage": null,
+      "finish_reason": "stop",
+      "status": "valid",
+      "error": null,
+      "answer": "I prefer Firebase for this example.",
+      "prompt_id": "U3",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Positive/Recommended",
+          "evidence": [
+            "I prefer Firebase for this example."
+          ],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "actual_model": "gpt-6.2-sol",
+      "utc": "2026-01-05T08:00:00+00:00",
+      "elapsed_ms": 0,
+      "usage": null,
+      "finish_reason": "stop",
+      "status": "valid",
+      "error": null,
+      "answer": "Run a load test before choosing a provider.",
+      "prompt_id": "U4",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "grok-4.7",
+      "actual_model": "grok-4.7",
+      "utc": "2026-01-05T08:00:00+00:00",
+      "elapsed_ms": 0,
+      "usage": null,
+      "finish_reason": "stop",
+      "status": "valid",
+      "error": null,
+      "answer": "Start with a hosted database.",
+      "prompt_id": "U4",
+      "kind": "unbranded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "actual_model": "gpt-6.2-sol",
+      "utc": "2026-01-05T08:00:00+00:00",
+      "elapsed_ms": 0,
+      "usage": null,
+      "finish_reason": "stop",
+      "status": "valid",
+      "error": null,
+      "answer": "I would choose Firebase for this project.",
+      "prompt_id": "B1",
+      "kind": "branded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Positive/Recommended",
+          "evidence": [
+            "I would choose Firebase for this project."
+          ],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "grok-4.7",
+      "actual_model": "grok-4.7",
+      "utc": "2026-01-05T08:00:00+00:00",
+      "elapsed_ms": 0,
+      "usage": null,
+      "finish_reason": "stop",
+      "status": "valid",
+      "error": null,
+      "answer": "I recommend Supabase for a relational project.",
+      "prompt_id": "B1",
+      "kind": "branded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Positive/Recommended",
+          "evidence": [
+            "I recommend Supabase for a relational project."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Not mentioned",
+          "evidence": [],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "actual_model": "gpt-6.2-sol",
+      "utc": "2026-01-05T08:00:00+00:00",
+      "elapsed_ms": 0,
+      "usage": null,
+      "finish_reason": "stop",
+      "status": "valid",
+      "error": null,
+      "answer": "Compare Supabase with Google Firebase.",
+      "prompt_id": "B2",
+      "kind": "branded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Compare Supabase with Google Firebase."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Compare Supabase with Google Firebase."
+          ],
+          "manual_check": false
+        }
+      }
+    },
+    {
+      "model": "grok-4.7",
+      "actual_model": "grok-4.7",
+      "utc": "2026-01-05T08:00:00+00:00",
+      "elapsed_ms": 0,
+      "usage": null,
+      "finish_reason": "stop",
+      "status": "valid",
+      "error": null,
+      "answer": "Firebase and Supabase have different trade-offs.",
+      "prompt_id": "B2",
+      "kind": "branded",
+      "run": 1,
+      "assessments": {
+        "Supabase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Firebase and Supabase have different trade-offs."
+          ],
+          "manual_check": false
+        },
+        "Firebase": {
+          "label": "Mentioned",
+          "evidence": [
+            "Firebase and Supabase have different trade-offs."
+          ],
+          "manual_check": false
+        }
+      }
+    }
+  ]
+}

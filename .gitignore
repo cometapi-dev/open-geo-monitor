@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env*
+/output/
+/baseline/
+/brand.json
+/week-*/

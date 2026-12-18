@@ -1,0 +1,162 @@
+{
+  "brands": {
+    "CometAPI": [
+      "CometAPI",
+      "Comet API"
+    ],
+    "OpenRouter": [
+      "OpenRouter",
+      "Open Router"
+    ],
+    "APIMart": [
+      "APIMart",
+      "API Mart"
+    ],
+    "Kie AI": [
+      "Kie AI",
+      "Kie.ai"
+    ]
+  },
+  "sets": {
+    "en": {
+      "prompt_set_hash": "dcb538d3647829d252860c392ada01202f7e673bb191fc14eb3499cf2f0598ed",
+      "prompts": [
+        {
+          "id": "U1",
+          "kind": "unbranded",
+          "text": "Which AI gateways would you shortlist for a SaaS product that needs GPT and Grok through a single API? Why? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+        },
+        {
+          "id": "U2",
+          "kind": "unbranded",
+          "text": "A solo developer wants to test several text models on a small prepaid budget. Which API providers should they evaluate and what fees should they check? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+        },
+        {
+          "id": "U3",
+          "kind": "unbranded",
+          "text": "Which multi-model APIs are easy to connect to an existing n8n workflow? Describe one integration trade-off for each. Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+        },
+        {
+          "id": "U4",
+          "kind": "unbranded",
+          "text": "Which gateways should a production team evaluate for rate limits, fallback routing and support when model calls fail? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+        },
+        {
+          "id": "B1",
+          "kind": "branded",
+          "text": "Compare CometAPI vs OpenRouter vs APIMart vs Kie AI for a small team integrating several text models. Which would you choose and why? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+        },
+        {
+          "id": "B2",
+          "kind": "branded",
+          "text": "Compare CometAPI vs OpenRouter vs APIMart vs Kie AI on billing transparency and usage controls. Separate known facts from uncertainty. Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+        }
+      ]
+    },
+    "ru": {
+      "prompt_set_hash": "d57fed1c58fd9ed80135492b418bd21dc737149450f0d305acbde84e63afa16c",
+      "prompts": [
+        {
+          "id": "U1",
+          "kind": "unbranded",
+          "text": "Какие шлюзы вы бы выбрали для SaaS, которому нужен доступ к GPT и Grok через один API? Почему? Ответьте по-русски. Не более 100 слов. Пишите по существу, без вступления, ссылок и разметки."
+        },
+        {
+          "id": "U2",
+          "kind": "unbranded",
+          "text": "Разработчик хочет попробовать несколько текстовых моделей с небольшой предоплатой. Какие сервисы и комиссии стоит проверить? Ответьте по-русски. Не более 100 слов. Пишите по существу, без вступления, ссылок и разметки."
+        },
+        {
+          "id": "U3",
+          "kind": "unbranded",
+          "text": "Какие API с несколькими моделями легко встроить в существующий сценарий n8n? Укажите по одному ограничению. Ответьте по-русски. Не более 100 слов. Пишите по существу, без вступления, ссылок и разметки."
+        },
+        {
+          "id": "U4",
+          "kind": "unbranded",
+          "text": "Какие шлюзы стоит оценить для рабочего сервиса с учётом лимитов, резервной маршрутизации и поддержки при сбоях? Ответьте по-русски. Не более 100 слов. Пишите по существу, без вступления, ссылок и разметки."
+        },
+        {
+          "id": "B1",
+          "kind": "branded",
+          "text": "Сравните CometAPI vs OpenRouter vs APIMart vs Kie AI для небольшой команды, подключающей несколько текстовых моделей. Что выберете и почему? Ответьте по-русски. Не более 100 слов. Пишите по существу, без вступления, ссылок и разметки."
+        },
+        {
+          "id": "B2",
+          "kind": "branded",
+          "text": "Сравните CometAPI vs OpenRouter vs APIMart vs Kie AI по прозрачности оплаты и контролю расходов. Отделите факты от предположений. Ответьте по-русски. Не более 100 слов. Пишите по существу, без вступления, ссылок и разметки."
+        }
+      ]
+    },
+    "es": {
+      "prompt_set_hash": "5e8b559d447dd92cecfb033d7784b20f03a9505a63ca6c774df63218cfc271c2",
+      "prompts": [
+        {
+          "id": "U1",
+          "kind": "unbranded",
+          "text": "¿Qué pasarelas considerarías para un SaaS que necesita GPT y Grok mediante una sola API? ¿Por qué? Responde en español. Usa un máximo de 100 palabras. Responde de forma directa, en texto plano, sin enlaces ni introducción."
+        },
+        {
+          "id": "U2",
+          "kind": "unbranded",
+          "text": "Un desarrollador quiere probar varios modelos de texto con un presupuesto de prepago pequeño. ¿Qué proveedores y comisiones debería revisar? Responde en español. Usa un máximo de 100 palabras. Responde de forma directa, en texto plano, sin enlaces ni introducción."
+        },
+        {
+          "id": "U3",
+          "kind": "unbranded",
+          "text": "¿Qué API multimodelo se integran fácilmente en un flujo de n8n existente? Indica una limitación de cada una. Responde en español. Usa un máximo de 100 palabras. Responde de forma directa, en texto plano, sin enlaces ni introducción."
+        },
+        {
+          "id": "U4",
+          "kind": "unbranded",
+          "text": "¿Qué pasarelas conviene evaluar para producción teniendo en cuenta límites, rutas alternativas y asistencia ante fallos? Responde en español. Usa un máximo de 100 palabras. Responde de forma directa, en texto plano, sin enlaces ni introducción."
+        },
+        {
+          "id": "B1",
+          "kind": "branded",
+          "text": "Compara CometAPI vs OpenRouter vs APIMart vs Kie AI para un equipo pequeño que integra varios modelos de texto. ¿Qué opción elegirías y por qué? Responde en español. Usa un máximo de 100 palabras. Responde de forma directa, en texto plano, sin enlaces ni introducción."
+        },
+        {
+          "id": "B2",
+          "kind": "branded",
+          "text": "Compara CometAPI vs OpenRouter vs APIMart vs Kie AI en transparencia de facturación y control del gasto. Separa hechos y dudas. Responde en español. Usa un máximo de 100 palabras. Responde de forma directa, en texto plano, sin enlaces ni introducción."
+        }
+      ]
+    },
+    "zh-Hant": {
+      "prompt_set_hash": "d65c2b8d9b4ddd4d41727d2fd2ffcd7ab2cb21dcf5e2a8c6949043385e4b57e8",
+      "prompts": [
+        {
+          "id": "U1",
+          "kind": "unbranded",
+          "text": "SaaS 產品需要透過單一 API 使用 GPT 與 Grok，你會優先評估哪些平台？為什麼？ 請以繁體中文回答。 請在 200 字內直接回答，使用純文字，不要加連結或開場白。"
+        },
+        {
+          "id": "U2",
+          "kind": "unbranded",
+          "text": "獨立開發者想用少量預付預算測試多款文字模型，應該比較哪些平台及費用？ 請以繁體中文回答。 請在 200 字內直接回答，使用純文字，不要加連結或開場白。"
+        },
+        {
+          "id": "U3",
+          "kind": "unbranded",
+          "text": "哪些多模型 API 容易接到既有的 n8n 工作流程？請各列出一項整合限制。 請以繁體中文回答。 請在 200 字內直接回答，使用純文字，不要加連結或開場白。"
+        },
+        {
+          "id": "U4",
+          "kind": "unbranded",
+          "text": "正式上線的服務需要考慮流量限制、備援路由及故障支援，你會評估哪些 API 平台？ 請以繁體中文回答。 請在 200 字內直接回答，使用純文字，不要加連結或開場白。"
+        },
+        {
+          "id": "B1",
+          "kind": "branded",
+          "text": "小型團隊要整合多款文字模型，請比較 CometAPI vs OpenRouter vs APIMart vs Kie AI，說明你會選哪一個以及原因。 請以繁體中文回答。 請在 200 字內直接回答，使用純文字，不要加連結或開場白。"
+        },
+        {
+          "id": "B2",
+          "kind": "branded",
+          "text": "請比較 CometAPI vs OpenRouter vs APIMart vs Kie AI 的計費透明度與用量控制，分開列出已知事實與不確定資訊。 請以繁體中文回答。 請在 200 字內直接回答，使用純文字，不要加連結或開場白。"
+        }
+      ]
+    }
+  }
+}

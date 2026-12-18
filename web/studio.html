@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-__HASH__'; connect-src https://api.cometapi.com/v1/chat/completions; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Open GEO Monitor · Marketing Edition 0.2</title>
+<style>
+__REPORT_CSS__
+body{background:linear-gradient(145deg,#eff5ff,#f7f8fb 52%,#f2f5fa);min-height:100vh}
+main,footer{width:min(1060px,92%)}header{border-bottom:1px solid #dde4ed;padding:20px 0}h1{font-size:clamp(33px,5vw,58px);margin-top:38px}h2{margin-top:0;font-size:24px}
+main>p{color:#515f72;max-width:750px}button,input,select,textarea,.button{font:inherit;color:inherit;min-width:0}button,select,.button{cursor:pointer}
+button,.button{border:0;border-radius:14px;padding:12px 19px;text-decoration:none;background:#e7efff;color:#1453b7;font-weight:600;display:inline-block;text-align:center}
+button:hover,.button:hover{filter:brightness(.95)}button:disabled{opacity:.5;cursor:wait}button.primary{background:#1558d5;color:white;width:100%;margin-top:18px}button.text{background:transparent;padding:4px 0;font-size:14px}button:focus-visible,.button:focus-visible{outline:3px solid #7bafff;outline-offset:3px}
+label{display:block;font-size:14px;font-weight:600;color:#303b51}input,select,textarea{display:block;background:#fbfcff;border-radius:11px;border:1px solid #d8dfe9;padding:11px 13px;width:100%;font-size:16px;font-weight:400;margin-top:6px;outline:none}textarea{resize:vertical;min-height:78px}input:focus,select:focus,textarea:focus{border-color:#407ada;box-shadow:0 0 0 3px #dfebff}
+header label{display:flex;gap:12px;align-items:center}header select{width:auto;margin:0;background:white;padding:8px 14px}
+.columns{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:20px;margin:26px 0;align-items:start}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fields>*+*{margin-top:16px}.fields article{margin:0}aside{display:grid;gap:16px}.num{display:inline-block;border-radius:50%;background:#ebf2ff;color:#165bc1;font:600 16px/30px system-ui;width:30px;text-align:center;margin-right:8px;vertical-align:middle}.total{font-size:21px;font-weight:600;color:#194ea6;margin-bottom:4px}.line{border-top:1px solid #e8ebf1;padding-top:14px}.plan small{display:block;margin:10px 0}.demoBox{background:#192942;color:#fff}.demoBox p{color:#b7ccec}.demoBox button{background:#fff;width:100%}.demoBox b{font-size:22px;letter-spacing:-.02em}.plan .row{font-size:14px;margin:8px 0}.plan .row b{margin-left:auto}.alert{background:#ffe6df;color:#8b2e21;border-radius:14px;padding:15px;margin:15px 0}.alert:empty{display:none}.prompt{font-size:15px;border-top:1px solid #e4ebf3;padding:12px 0}.prompt b{color:#185ec4;margin-right:8px}.fields small{display:block}.sticky{position:sticky;top:10px}#meter{width:100%;height:12px;accent-color:#1453b7}#report h2{margin-top:28px}#report h1{font-size:40px}#report article+article{margin:0}#report .grid{margin-bottom:16px}.actions{margin:24px 0}.actions .primary{width:auto;margin:0}.actions a{font-size:14px}footer{font-weight:400;border-top:1px solid #dce2ea;margin-top:32px}footer p{max-width:750px}footer a{white-space:nowrap}section[hidden],[hidden]{display:none!important}
+@media(max-width:760px){.columns,.pair{grid-template-columns:minmax(0,1fr)}.columns{gap:14px}.sticky{position:static}header label span{display:none}header b{font-size:10px}header select{max-width:130px}article{padding:19px}h1{margin-top:22px}.actions{gap:8px}button,.button{padding:11px 13px;font-size:14px}}
+@media(min-width:761px){#mobileDemo{display:none}}@media(max-width:760px){.demoBox{display:none}}
+header nav{display:flex;gap:8px}header nav button{padding:8px 12px;font-size:14px}header{padding:14px 0}h1{margin-top:25px;font-size:clamp(30px,4vw,46px)}.fields>*+*{margin-top:12px}.fields label input{margin-top:4px}.columns{margin:18px 0}.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.tools button{font-size:14px;padding:9px 12px}.tools select{width:auto;max-width:100%;margin:0}.tools>*{max-width:100%}.question{padding:16px 0;border-top:1px solid #e1e7f0}.question textarea{min-height:115px}.question select{font-size:14px;padding:6px 8px}.question b{color:#164d9b}.fields .primary{margin-top:12px}button:disabled{opacity:.45}input[type=checkbox]{display:inline;width:auto;margin:0 6px 0 0}.note{color:#166340;font-weight:600}.note:empty{display:none}#library article{margin:14px 0}#library h3{font-size:21px}dialog{border:0;border-radius:22px;width:min(590px,94vw);color:#172034;max-height:90vh}dialog::backdrop{background:#0a1d3b66}dialog pre{max-height:26vh;overflow:auto;font-size:14px}dialog .tools{margin-top:16px}.preset{margin:18px 0 0}#savePlan{background:#dff5ee;color:#075b47}#workspace{margin:18px 0}.sticky{max-height:calc(100vh - 24px);overflow:auto}.prompt small{display:block}.compact{font-size:14px}#report h1{font-size:clamp(26px,4vw,40px)}.draft{background:#f2f6fc;padding:12px;margin-top:12px}#keyError{position:sticky;bottom:0;z-index:2}.new{background:#174da6;color:#fff}.actions button{font-size:14px;padding:9px 12px}
+@media(max-width:760px){header nav{order:3;width:100%}.sticky{max-height:none;overflow:visible}.columns{display:flex;flex-direction:column}.columns>*{width:100%}.tools select{width:100%}.question select{width:auto;max-width:48%}.question textarea{min-height:150px}header{gap:8px}.actions .row{gap:6px}.actions .primary{margin:0}}
+@media print{main>header,.actions,main>footer,#storeNotice{display:none!important}#report h2{break-after:avoid}#report article{break-inside:avoid}}
+@media(min-width:761px){#review .sticky{padding:18px 20px}#review .sticky>*+*{margin-top:9px}#review .sticky small{font-size:13px}#review .sticky .line{padding-top:9px}#review .sticky input,#review .sticky select{padding:8px 10px}#review .sticky p,#review .sticky h2{margin-bottom:0}#review .sticky .primary{position:sticky;bottom:0}}
+.prompt .signal{font-size:13px;color:#596b83;font-weight:400;margin-top:6px}.prompt .tools{gap:6px}.prompt .warn:not(:empty){margin-top:6px;font-weight:600}
+</style></head>
+<body><main>
+<header><b>● OPEN GEO MONITOR · 0.2</b><nav><button id="home" data-t="home"></button><button id="projects" data-t="library"></button></nav><label><span data-t="ui"></span><select id="ui"></select></label></header>
+<p class="note" id="storeNotice" role="status"></p>
+<section id="library" hidden><h1 data-t="library"></h1><p data-t="local"></p>
+<div class="tools"><button id="import" class="new" data-t="import"></button><input id="files" type="file" accept=".json" multiple hidden><button id="demoPair" data-t="demoPair"></button></div>
+<div id="libraryError" class="alert" role="alert"></div><div id="workspace"></div><div id="compareBox" hidden><h2 data-t="compare"></h2>
+<div class="pair"><label><span data-t="baseline"></span><select id="before"></select></label><label><span data-t="latest"></span><select id="after"></select></label></div>
+<button class="primary" id="compare" data-t="compare"></button></div><div class="alert" id="compareError" role="alert"></div></section>
+<section id="setup">
+<h1 data-t="title"></h1><p data-t="intro"></p>
+<button id="mobileDemo" class="text" data-t="demo" style="margin-bottom:6px"></button>
+<div class="tools preset"><button id="preset" class="new" data-t="preset"></button><button id="example" data-t="example"></button><button id="briefBtn" data-t="brief"></button></div>
+<div id="briefBox" hidden><textarea id="description" maxlength="1600" data-placeholder="aidetail"></textarea><button id="draft" data-t="draft"></button></div>
+<div class="columns"><article class="fields">
+<div class="row"><h2 style="margin:0"><span class="num">1</span><span data-t="setup"></span></h2><button id="clear" class="text" data-t="clear"></button></div>
+<div class="pair"><label><span data-t="brand"></span><input id="brand" maxlength="80" placeholder="Mailchimp" autocomplete="off"></label><label><span data-t="rivals"></span><input id="rivals" maxlength="240" placeholder="Brevo, Kit" autocomplete="off"></label></div>
+<small data-t="otherNames"></small><label><span data-t="aliases"></span><input id="aliases" maxlength="180" autocomplete="off"></label>
+<label class="line"><span data-t="market"></span><select id="market"></select></label>
+<small data-t="hint"></small>
+<label><span data-t="industry"></span><input id="industry" maxlength="150" autocomplete="off"></label>
+<label><span data-t="task"></span><textarea id="task" maxlength="350" autocomplete="off"></textarea></label>
+<div class="alert" id="setupError" role="alert"></div>
+<button id="preview" data-t="preview" class="primary"></button></article>
+<aside><article class="plan"><h2 data-t="plan"></h2>
+<label><span data-t="size"></span><select id="size"><option value="quick" data-t="quick"></option><option value="full" data-t="full"></option></select></label>
+<p class="total" style="margin-top:18px" id="total"></p><p>gpt-6.2-sol · grok-4.7</p>
+<div class="row line"><span data-t="unbranded"></span><b id="nU"></b></div><div class="row"><span data-t="branded"></span><b id="nB"></b></div>
+<small data-t="tokens"></small><small data-t="cost"></small><button id="next" class="primary" data-t="preview"></button></article>
+<article class="demoBox"><b>Supabase vs Firebase</b><p data-t="sample"></p><button id="demo" data-t="demo"></button></article></aside></div></section>
+<section id="review" hidden><div class="columns"><article><div class="row"><h2><span class="num">2</span><span data-t="questions"></span></h2><button class="text" id="edit" data-t="edit"></button></div>
+<p class="muted" data-t="guidance"></p><div class="tools"><button id="add" data-t="add"></button><select id="toLang" aria-label="Language"></select><button id="translate" data-t="translate"></button></div><div id="prompts"></div><label><span data-t="paste"></span><textarea id="bulk" maxlength="16000"></textarea></label><button id="append" data-t="append"></button></article>
+<article class="fields sticky"><label><span data-t="project"></span><input id="projectName" maxlength="100" autocomplete="off"></label>
+<div class="tools"><button id="savePlan" data-t="savePlan"></button><button id="backup" data-t="backup"></button></div>
+<div class="pair"><label><span data-t="runs"></span><select id="runs"><option>1</option><option>2</option><option>3</option><option>5</option></select></label><label><span data-t="limit"></span><input id="limit" type="number" min="1" max="180" value="30"></label></div>
+<h2 id="estimate"></h2><p class="compact" id="breakdown"></p><small data-t="tokens"></small><small data-t="cost"></small>
+<label><input type="checkbox" id="keep"><span data-t="keep"></span></label>
+<label class="line"><span data-t="key"></span><input type="password" id="key" maxlength="512" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+<a href="https://www.cometapi.com/quickstart/?utm_source=github&amp;utm_medium=oss_owned&amp;utm_campaign=geo-spy&amp;utm_content=app_get_key" target="_blank" rel="noopener noreferrer" data-t="get"></a>
+<small data-t="privacy"></small><div class="alert" id="keyError" role="alert"></div><button id="run" class="primary" data-t="run"></button>
+<div id="progress" hidden aria-live="polite"><p id="status"></p><progress id="meter" value="0" max="12"></progress><button id="stop" data-t="stop"></button></div></article></div></section>
+<section id="results" hidden><div class="row actions"><button id="back" data-t="back"></button><div class="tools"><button id="saveResult" data-t="saveResult"></button><button id="advice" data-t="advice"></button><button id="snapshot" data-t="snapshot"></button><button id="csv">CSV</button><button id="print" data-t="print"></button><button class="primary" id="save" data-t="save"></button></div></div><div id="report"></div></section>
+<dialog id="assistant"><h2 id="aiTitle"></h2><p data-t="aiNotice"></p><pre id="aiInput"></pre><label><span data-t="key"></span><input type="password" id="aiKey" autocomplete="off" maxlength="512"></label><p id="aiError" class="alert" role="alert"></p><div class="tools"><button id="dismiss" data-t="cancel"></button><button class="new" id="confirmAI" data-t="confirmPaid"></button></div></dialog>
+<footer><p data-t="caution"></p><a href="https://github.com/cometapi-dev/open-geo-monitor" rel="noreferrer">GitHub ↗</a></footer>
+</main><script>__SCRIPT__</script></body></html>

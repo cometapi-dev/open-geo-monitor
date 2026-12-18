@@ -1,0 +1,35 @@
+{
+  "prompt_set_hash": "a86a01930d94ba197f3f420cd5e335e75cf5286ab2525f682cdcc5dd0bbd6dd2",
+  "prompts": [
+    {
+      "id": "U1",
+      "kind": "unbranded",
+      "text": "Which backend as a service providers would you shortlist for building a collaborative SaaS app with user authentication and real-time updates, and why? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "U2",
+      "kind": "unbranded",
+      "text": "What should a solo founder use for building a collaborative SaaS app with user authentication and real-time updates on a tight budget? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "U3",
+      "kind": "unbranded",
+      "text": "Which tools make building a collaborative SaaS app with user authentication and real-time updates fastest for a small team? Explain one trade-off per option. Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "U4",
+      "kind": "unbranded",
+      "text": "What are reliable options for building a collaborative SaaS app with user authentication and real-time updates as traffic grows? Compare operational risks. Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "B1",
+      "kind": "branded",
+      "text": "Supabase vs Firebase: which would you choose for building a collaborative SaaS app with user authentication and real-time updates, and why? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    },
+    {
+      "id": "B2",
+      "kind": "branded",
+      "text": "Compare Supabase vs Firebase for a small team evaluating backend as a service. Where does each fall short? Answer in English. Use at most 100 words. Be direct, use plain text and omit links and introductions."
+    }
+  ]
+}

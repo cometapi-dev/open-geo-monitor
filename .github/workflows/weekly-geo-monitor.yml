@@ -1,0 +1,61 @@
+name: Weekly GEO Monitor
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: '17 8 * * 1'  # Mondays, UTC
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: geo-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Find last successful run on this branch
+        id: previous
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run_id=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/workflows/weekly-geo-monitor.yml/runs" \
+            -f branch="$GITHUB_REF_NAME" -f status=success -F per_page=20 \
+            --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID)] | first | .id // empty")
+          if [[ -n "$run_id" ]]; then
+            artifact=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id/artifacts" \
+              --jq '.artifacts[] | select(.name == "geo-report" and .expired == false) | .id')
+            if [[ -n "$artifact" ]]; then
+              echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
+              echo 'baseline=baseline/snapshot.json' >> "$GITHUB_OUTPUT"
+            fi
+          fi
+      - name: Restore baseline
+        if: steps.previous.outputs.run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: geo-report
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.previous.outputs.run_id }}
+          path: baseline
+      - name: Measure API visibility
+        uses: ./
+        with:
+          baseline: ${{ steps.previous.outputs.baseline }}
+        env:
+          COMETAPI_API_KEY: ${{ secrets.COMETAPI_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: geo-report
+          path: output/
+          if-no-files-found: error
+          retention-days: 30

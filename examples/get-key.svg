@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="42" viewBox="0 0 230 42" role="img" aria-label="Get a CometAPI API key">
+  <rect width="230" height="42" rx="21" fill="#125bc6"/>
+  <text x="19" y="26.5" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="white">Get a CometAPI API key</text>
+  <path d="M196 21h15m-6-6 6 6-6 6" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

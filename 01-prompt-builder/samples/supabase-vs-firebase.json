@@ -1,0 +1,10 @@
+{
+  "brand": "Supabase",
+  "aliases": ["Supabase.com"],
+  "industry": "backend as a service",
+  "scenario": "building a collaborative SaaS app with user authentication and real-time updates",
+  "competitors": [
+    {"name": "Firebase", "aliases": ["Google Firebase"]}
+  ],
+  "language": "English"
+}
