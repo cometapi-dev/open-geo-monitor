@@ -6,7 +6,9 @@ Track brand mentions across GPT and Grok. Bring your own API key. No software su
 
 [![Get a CometAPI API key](examples/get-key.svg)](https://www.cometapi.com/quickstart/?utm_source=github&utm_medium=oss_owned&utm_campaign=geo-spy&utm_content=readme_top_cta)
 
-**[Download the browser app](Studio.html?raw=1)** · [Read a real report](examples/demo-summary.md) · [Download offline HTML](examples/demo-report.html?raw=1) · [See a synthetic comparison](examples/diff.md)
+**[View 12 real answers online — no key needed](https://cometapi-dev.github.io/open-geo-monitor/)** · **[Download Studio.html](https://github.com/cometapi-dev/open-geo-monitor/releases/download/v0.2.0-beta.1/Studio.html)**
+
+[Read the summary](examples/demo-summary.md) · [Download the offline report](examples/demo-report.html?raw=1) · [See a synthetic comparison](examples/diff.md)
 
 Open GEO Monitor asks the same buyer questions across models. See which tools come up **before you name them**, then open each answer to check the wording yourself. Built by CometAPI. The software is MIT-licensed; new scans use the CometAPI endpoint.
 
@@ -18,7 +20,7 @@ Open GEO Monitor asks the same buyer questions across models. See which tools co
 
 ![Edit buyer questions, choose an intent and preview the request budget in Studio](examples/studio-review.png)
 
-1. [Download Studio](Studio.html?raw=1) and open the saved `Studio.html` in a current Chrome or Edge browser. If GitHub shows the source, choose **Download raw file**. No Python or terminal needed.
+1. [Download Studio](https://github.com/cometapi-dev/open-geo-monitor/releases/download/v0.2.0-beta.1/Studio.html) and open the saved `Studio.html` in a current Chrome or Edge browser. No Python or terminal needed.
 2. Choose the interface and question languages separately. Try the recorded English sample or go to **My projects → Try a synthetic comparison**. Both are free. For a new study, choose a preset or fill in your brand, competitors, category and customer task. Use `Brand | Alias, Other brand` for competitor aliases.
 3. Preview questions for free. Edit, remove or paste questions, label buyer intent, then **Save project locally** or **Export project**. Pasted questions start as unbranded. Switch named comparisons to the correct type. The product category and task should be in the question language.
 4. For a live scan, check the request count, enter a CometAPI key and choose **Start paid scan**. Scans send the displayed questions directly to CometAPI. No proxy or key storage. With one sample per question, quick mode makes 12 calls and full mode makes 20. Increase the 30-request limit explicitly for larger studies, up to 180 per scan. Stopping cancels pending work only; in-flight requests may still incur charges.
